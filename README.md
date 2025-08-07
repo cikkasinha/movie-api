@@ -79,4 +79,3 @@ MIT License. See LICENSE for details.
 
 ---
 
-Let me know if you'd like to include screenshots, deployment instructions, or a sample response from the API. I can also help you write a `LICENSE` file or a `.env` setup for your API key.
